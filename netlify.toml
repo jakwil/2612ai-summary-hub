@@ -1,0 +1,17 @@
+
+[build]
+  # คำสั่งที่ Netlify จะใช้ในการเปลี่ยนโค้ด TSX เป็นไฟล์เว็บปกติ
+  command = "npm run build"
+  # โฟลเดอร์ที่ได้จากการ build ซึ่งจะเป็นตัวที่แสดงบนหน้าเว็บจริง
+  publish = "dist"
+
+[build.environment]
+  # ระบุเวอร์ชันของ Node.js เพื่อความเสถียร
+  NODE_VERSION = "20"
+
+[[redirects]]
+  # สำหรับแอปประเภท Single Page Application (SPA) 
+  # เพื่อให้เวลา Refresh หน้าเว็บแล้วไม่เจอ Error 404
+  from = "/*"
+  to = "/index.html"
+  status = 200

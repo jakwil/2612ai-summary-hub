@@ -1,0 +1,7 @@
+{
+  "name": "2612 Summary",
+  "description": "An aesthetic platform for presenting summaries in various formats (Slides, Infographics, Docs, Videos, Mindmaps) with an integrated AI voice assistant trained on your content.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
